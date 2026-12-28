@@ -1,0 +1,20 @@
+schema_version = "1.0.0"
+
+id = "jinkra_mine_shader"
+version = "2.0.0"
+name = "JinkraMineShader"
+tagline = "Load Minecraft shader packs as lighting, sky and materials"
+maintainer = "Jinkra"
+type = "add-on"
+website = "https://github.com/Jinkra/JinkraMineShader"
+tags = ["Lighting", "Material", "Import-Export"]
+
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Jacob", "2026 Jinkra"]
+
+[permissions]
+files = "Read shader pack ZIP files and read or write preset files"
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "*.zip"]

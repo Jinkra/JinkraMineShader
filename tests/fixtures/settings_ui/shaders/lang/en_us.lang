@@ -1,0 +1,14 @@
+option.ENABLE_SHADOWS=Direct Shadows
+option.ENABLE_SHADOWS.comment=Cast shadows from the sun and moon.
+option.SHADOW_QUALITY=Shadow Quality
+value.SHADOW_QUALITY.0.5=Low
+value.SHADOW_QUALITY.1.0=Balanced
+value.SHADOW_QUALITY.2.0=Cinematic
+suffix.SHADOW_QUALITY=\u0020quality
+screen.LIGHTING=Direct Light
+screen.ATMOSPHERE=World & Fog
+screen.CLOUDS=§bCloud Settings§r
+screen.CLOUDS.comment=Layered cloud controls from this pack.
+profile.LOW=Fast
+profile.HIGH=High Quality
+profile.comment=Low is faster. High keeps the expensive effects.
